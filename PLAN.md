@@ -905,7 +905,7 @@ areas:
 - [ET 模块目录](https://github.com/egametang/ET/tree/master/Packages)与[行为机说明](https://github.com/egametang/ET/blob/master/Book/6.2AI框架-行为机.md)：仅将核验过的概念作为设计参考，目录存在不等于已审查实现。
 - [System.Random 说明](https://learn.microsoft.com/zh-cn/dotnet/fundamentals/runtime-libraries/system-random)：不能假设同种子跨大版本序列一致。
 - [预测边界](https://docs.unity.cn/Packages/com.unity.netcode%401.5/manual/prediction-details.html)：预测支持不能代替确定性证据。
-- [TaskQuay GPT 联合讨论](https://chatgpt.com/c/6aa8c304-6bb8-83ee-96e3-04f118ae5b3b)：已完成两轮咨询；采纳跨模块回滚、身份/席位/内容边界建议；按用户决定保留正式回滚目标，并以源码和独立验证为准。
+- [网页版 ChatGPT 联合讨论](https://chatgpt.com/c/6aa8c304-6bb8-83ee-96e3-04f118ae5b3b)：已完成两轮咨询；采纳跨模块回滚、身份/席位/内容边界建议；按用户决定保留正式回滚目标，并以源码和独立验证为准。
 
 ## 维护入口
 
